@@ -1,0 +1,33 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.1 (lin64) Build 6140274 Wed May 21 22:58:25 MDT 2025
+| Date         : Mon Feb  2 21:01:04 2026
+| Host         : arunupscee-HP-EliteDesk-800-G8-Tower-PC running 64-bit Ubuntu 24.04.3 LTS
+| Command      : report_utilization -hierarchical -file vivado/reports/utilization_hierarchical.txt
+| Design       : qnn_top
+| Device       : xc7a35tcpg236-1
+| Speed File   : -1
+| Design State : Synthesized
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++-------------+-----------------------+------------+------------+---------+------+------+--------+--------+------------+
+|   Instance  |         Module        | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | DSP Blocks |
++-------------+-----------------------+------------+------------+---------+------+------+--------+--------+------------+
+| qnn_top     |                 (top) |       6620 |       6620 |       0 |    0 | 4212 |      0 |      0 |         77 |
+|   (qnn_top) |                 (top) |          0 |          0 |       0 |    0 |    0 |      0 |      0 |          0 |
+|   U_BUFFER2 | inter_layer_buffer_32 |        135 |        135 |       0 |    0 |  480 |      0 |      0 |          0 |
+|   U_LAYER1  |     layer_engine_64_6 |        849 |        849 |       0 |    0 |   86 |      0 |      0 |         12 |
+|   U_LAYER2  |    layer_engine_32_64 |       5395 |       5395 |       0 |    0 | 3540 |      0 |      0 |         64 |
+|   U_LAYER3  |     layer_engine_1_32 |        229 |        229 |       0 |    0 |  101 |      0 |      0 |          1 |
++-------------+-----------------------+------------+------------+---------+------+------+--------+--------+------------+
+
+

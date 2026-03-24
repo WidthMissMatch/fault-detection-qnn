@@ -1,0 +1,6 @@
+## Timing Constraints - FD QNN on 32x32 Matrix Engine (ZCU106)
+## Same constraints as sequential QNN for fair comparison
+
+create_clock -period 10.000 -name clk [get_ports clk]
+set_input_delay -clock clk 2.0 [get_ports -filter {NAME != clk}]
+set_output_delay -clock clk 2.0 [get_ports *]

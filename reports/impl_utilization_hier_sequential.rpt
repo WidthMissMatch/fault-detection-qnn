@@ -1,0 +1,35 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.1 (lin64) Build 6140274 Wed May 21 22:58:25 MDT 2025
+| Date         : Sun Feb 15 01:39:30 2026
+| Host         : arunupscee-HP-EliteDesk-800-G8-Tower-PC running 64-bit Ubuntu 24.04.3 LTS
+| Command      : report_utilization -hierarchical -file /home/arunupscee/Desktop/xtortion/fault_detection_qnn/reports/impl_utilization_hier_sequential.rpt
+| Design       : qnn_top
+| Device       : xczu7ev-ffvc1156-2-e
+| Speed File   : -2
+| Design State : Routed
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++-------------+-----------------------+------------+------------+---------+------+------+--------+--------+------+------------+
+|   Instance  |         Module        | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | URAM | DSP Blocks |
++-------------+-----------------------+------------+------------+---------+------+------+--------+--------+------+------------+
+| qnn_top     |                 (top) |       7718 |       7718 |       0 |    0 | 9380 |      0 |      0 |    0 |          3 |
+|   (qnn_top) |                 (top) |          0 |          0 |       0 |    0 |    0 |      0 |      0 |    0 |          0 |
+|   U_BUFFER1 | inter_layer_buffer_64 |        255 |        255 |       0 |    0 |  960 |      0 |      0 |    0 |          0 |
+|   U_BUFFER2 | inter_layer_buffer_32 |        135 |        135 |       0 |    0 |  480 |      0 |      0 |    0 |          0 |
+|   U_LAYER1  |     layer_engine_64_6 |       4835 |       4835 |       0 |    0 | 5185 |      0 |      0 |    0 |          1 |
+|   U_LAYER2  |    layer_engine_32_64 |       2362 |       2362 |       0 |    0 | 2641 |      0 |      0 |    0 |          1 |
+|   U_LAYER3  |     layer_engine_1_32 |        120 |        120 |       0 |    0 |  109 |      0 |      0 |    0 |          1 |
++-------------+-----------------------+------------+------------+---------+------+------+--------+--------+------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

@@ -1,0 +1,134 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.1 (lin64) Build 6140274 Wed May 21 22:58:25 MDT 2025
+| Date         : Sun Feb 15 23:02:47 2026
+| Host         : arunupscee-HP-EliteDesk-800-G8-Tower-PC running 64-bit Ubuntu 24.04.3 LTS
+| Command      : report_utilization -hierarchical -file /home/arunupscee/Desktop/xtortion/fault_detection_qnn/reports/engine32x32/impl_utilization_hier.rpt
+| Design       : fd_qnn_engine32x32_top
+| Device       : xczu7ev-ffvc1156-2-e
+| Speed File   : -2
+| Design State : Routed
+------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++----------------------------+------------------------------+------------+------------+---------+------+--------+--------+--------+------+------------+
+|          Instance          |            Module            | Total LUTs | Logic LUTs | LUTRAMs | SRLs |   FFs  | RAMB36 | RAMB18 | URAM | DSP Blocks |
++----------------------------+------------------------------+------------+------------+---------+------+--------+--------+--------+------+------------+
+| fd_qnn_engine32x32_top     |                        (top) |      72316 |      72254 |      30 |   32 | 117830 |      1 |      2 |    0 |       1024 |
+|   (fd_qnn_engine32x32_top) |                        (top) |        131 |        101 |      30 |    0 |    182 |      0 |      0 |    0 |          0 |
+|   u_engine                 | matrix_engine_complete_32x32 |      72161 |      72129 |       0 |   32 | 117648 |      0 |      0 |    0 |       1024 |
+|     (u_engine)             | matrix_engine_complete_32x32 |          0 |          0 |       0 |    0 |      0 |      0 |      0 |    0 |          0 |
+|     compute_subsystem_inst |      compute_subsystem_32x32 |      67707 |      67675 |       0 |   32 | 115051 |      0 |      0 |    0 |       1024 |
+|       mac_array_inst       |              mac_array_32x32 |      67707 |      67675 |       0 |   32 | 115051 |      0 |      0 |    0 |       1024 |
+|         mac_row_0          |                   mac_row_32 |       2134 |       2133 |       0 |    1 |   3600 |      0 |      0 |    0 |         32 |
+|           (mac_row_0)      |                   mac_row_32 |        136 |        136 |       0 |    0 |     74 |      0 |      0 |    0 |          0 |
+|           adder_tree_inst  |        adder_tree_32to1_1052 |       1986 |       1985 |       0 |    1 |   1990 |      0 |      0 |    0 |          0 |
+|         mac_row_1          |                 mac_row_32_0 |       2127 |       2126 |       0 |    1 |   3595 |      0 |      0 |    0 |         32 |
+|           (mac_row_1)      |                 mac_row_32_0 |        137 |        137 |       0 |    0 |     73 |      0 |      0 |    0 |          0 |
+|           adder_tree_inst  |        adder_tree_32to1_1019 |       1986 |       1985 |       0 |    1 |   1986 |      0 |      0 |    0 |          0 |
+|         mac_row_10         |                 mac_row_32_1 |       2094 |       2093 |       0 |    1 |   3595 |      0 |      0 |    0 |         32 |
+|           (mac_row_10)     |                 mac_row_32_1 |        104 |        104 |       0 |    0 |     73 |      0 |      0 |    0 |          0 |
+|           adder_tree_inst  |         adder_tree_32to1_986 |       1986 |       1985 |       0 |    1 |   1986 |      0 |      0 |    0 |          0 |
+|         mac_row_11         |                 mac_row_32_2 |       2127 |       2126 |       0 |    1 |   3595 |      0 |      0 |    0 |         32 |
+|           (mac_row_11)     |                 mac_row_32_2 |        137 |        137 |       0 |    0 |     73 |      0 |      0 |    0 |          0 |
+|           adder_tree_inst  |         adder_tree_32to1_953 |       1986 |       1985 |       0 |    1 |   1986 |      0 |      0 |    0 |          0 |
+|         mac_row_12         |                 mac_row_32_3 |       2127 |       2126 |       0 |    1 |   3596 |      0 |      0 |    0 |         32 |
+|           (mac_row_12)     |                 mac_row_32_3 |        137 |        137 |       0 |    0 |     74 |      0 |      0 |    0 |          0 |
+|           adder_tree_inst  |         adder_tree_32to1_920 |       1986 |       1985 |       0 |    1 |   1986 |      0 |      0 |    0 |          0 |
+|         mac_row_13         |                 mac_row_32_4 |       2126 |       2125 |       0 |    1 |   3595 |      0 |      0 |    0 |         32 |
+|           (mac_row_13)     |                 mac_row_32_4 |        137 |        137 |       0 |    0 |     73 |      0 |      0 |    0 |          0 |
+|           adder_tree_inst  |         adder_tree_32to1_887 |       1986 |       1985 |       0 |    1 |   1986 |      0 |      0 |    0 |          0 |
+|         mac_row_14         |                 mac_row_32_5 |       2126 |       2125 |       0 |    1 |   3596 |      0 |      0 |    0 |         32 |
+|           (mac_row_14)     |                 mac_row_32_5 |        137 |        137 |       0 |    0 |     74 |      0 |      0 |    0 |          0 |
+|           adder_tree_inst  |         adder_tree_32to1_854 |       1986 |       1985 |       0 |    1 |   1986 |      0 |      0 |    0 |          0 |
+|         mac_row_15         |                 mac_row_32_6 |       2100 |       2099 |       0 |    1 |   3595 |      0 |      0 |    0 |         32 |
+|           (mac_row_15)     |                 mac_row_32_6 |        105 |        105 |       0 |    0 |     73 |      0 |      0 |    0 |          0 |
+|           adder_tree_inst  |         adder_tree_32to1_821 |       1986 |       1985 |       0 |    1 |   1986 |      0 |      0 |    0 |          0 |
+|         mac_row_16         |                 mac_row_32_7 |       2100 |       2099 |       0 |    1 |   3595 |      0 |      0 |    0 |         32 |
+|           (mac_row_16)     |                 mac_row_32_7 |        105 |        105 |       0 |    0 |     73 |      0 |      0 |    0 |          0 |
+|           adder_tree_inst  |         adder_tree_32to1_788 |       1986 |       1985 |       0 |    1 |   1986 |      0 |      0 |    0 |          0 |
+|         mac_row_17         |                 mac_row_32_8 |       2126 |       2125 |       0 |    1 |   3595 |      0 |      0 |    0 |         32 |
+|           (mac_row_17)     |                 mac_row_32_8 |        137 |        137 |       0 |    0 |     73 |      0 |      0 |    0 |          0 |
+|           adder_tree_inst  |         adder_tree_32to1_755 |       1986 |       1985 |       0 |    1 |   1986 |      0 |      0 |    0 |          0 |
+|         mac_row_18         |                 mac_row_32_9 |       2095 |       2094 |       0 |    1 |   3595 |      0 |      0 |    0 |         32 |
+|           (mac_row_18)     |                 mac_row_32_9 |        105 |        105 |       0 |    0 |     73 |      0 |      0 |    0 |          0 |
+|           adder_tree_inst  |         adder_tree_32to1_722 |       1986 |       1985 |       0 |    1 |   1986 |      0 |      0 |    0 |          0 |
+|         mac_row_19         |                mac_row_32_10 |       2187 |       2186 |       0 |    1 |   3595 |      0 |      0 |    0 |         32 |
+|           (mac_row_19)     |                mac_row_32_10 |        192 |        192 |       0 |    0 |     73 |      0 |      0 |    0 |          0 |
+|           adder_tree_inst  |         adder_tree_32to1_689 |       1986 |       1985 |       0 |    1 |   1986 |      0 |      0 |    0 |          0 |
+|         mac_row_2          |                mac_row_32_11 |       2127 |       2126 |       0 |    1 |   3596 |      0 |      0 |    0 |         32 |
+|           (mac_row_2)      |                mac_row_32_11 |        137 |        137 |       0 |    0 |     74 |      0 |      0 |    0 |          0 |
+|           adder_tree_inst  |         adder_tree_32to1_656 |       1986 |       1985 |       0 |    1 |   1986 |      0 |      0 |    0 |          0 |
+|         mac_row_20         |                mac_row_32_12 |       2095 |       2094 |       0 |    1 |   3595 |      0 |      0 |    0 |         32 |
+|           (mac_row_20)     |                mac_row_32_12 |        105 |        105 |       0 |    0 |     73 |      0 |      0 |    0 |          0 |
+|           adder_tree_inst  |         adder_tree_32to1_623 |       1986 |       1985 |       0 |    1 |   1986 |      0 |      0 |    0 |          0 |
+|         mac_row_21         |                mac_row_32_13 |       2126 |       2125 |       0 |    1 |   3595 |      0 |      0 |    0 |         32 |
+|           (mac_row_21)     |                mac_row_32_13 |        137 |        137 |       0 |    0 |     73 |      0 |      0 |    0 |          0 |
+|           adder_tree_inst  |         adder_tree_32to1_590 |       1986 |       1985 |       0 |    1 |   1986 |      0 |      0 |    0 |          0 |
+|         mac_row_22         |                mac_row_32_14 |       2095 |       2094 |       0 |    1 |   3595 |      0 |      0 |    0 |         32 |
+|           (mac_row_22)     |                mac_row_32_14 |        105 |        105 |       0 |    0 |     73 |      0 |      0 |    0 |          0 |
+|           adder_tree_inst  |         adder_tree_32to1_557 |       1986 |       1985 |       0 |    1 |   1986 |      0 |      0 |    0 |          0 |
+|         mac_row_23         |                mac_row_32_15 |       2095 |       2094 |       0 |    1 |   3595 |      0 |      0 |    0 |         32 |
+|           (mac_row_23)     |                mac_row_32_15 |        105 |        105 |       0 |    0 |     73 |      0 |      0 |    0 |          0 |
+|           adder_tree_inst  |         adder_tree_32to1_524 |       1986 |       1985 |       0 |    1 |   1986 |      0 |      0 |    0 |          0 |
+|         mac_row_24         |                mac_row_32_16 |       2133 |       2132 |       0 |    1 |   3596 |      0 |      0 |    0 |         32 |
+|           (mac_row_24)     |                mac_row_32_16 |        137 |        137 |       0 |    0 |     74 |      0 |      0 |    0 |          0 |
+|           adder_tree_inst  |         adder_tree_32to1_491 |       1986 |       1985 |       0 |    1 |   1986 |      0 |      0 |    0 |          0 |
+|         mac_row_25         |                mac_row_32_17 |       2132 |       2131 |       0 |    1 |   3595 |      0 |      0 |    0 |         32 |
+|           (mac_row_25)     |                mac_row_32_17 |        137 |        137 |       0 |    0 |     73 |      0 |      0 |    0 |          0 |
+|           adder_tree_inst  |         adder_tree_32to1_458 |       1986 |       1985 |       0 |    1 |   1986 |      0 |      0 |    0 |          0 |
+|         mac_row_26         |                mac_row_32_18 |       2095 |       2094 |       0 |    1 |   3595 |      0 |      0 |    0 |         32 |
+|           (mac_row_26)     |                mac_row_32_18 |        105 |        105 |       0 |    0 |     73 |      0 |      0 |    0 |          0 |
+|           adder_tree_inst  |         adder_tree_32to1_425 |       1986 |       1985 |       0 |    1 |   1986 |      0 |      0 |    0 |          0 |
+|         mac_row_27         |                mac_row_32_19 |       2126 |       2125 |       0 |    1 |   3595 |      0 |      0 |    0 |         32 |
+|           (mac_row_27)     |                mac_row_32_19 |        136 |        136 |       0 |    0 |     73 |      0 |      0 |    0 |          0 |
+|           adder_tree_inst  |         adder_tree_32to1_392 |       1986 |       1985 |       0 |    1 |   1986 |      0 |      0 |    0 |          0 |
+|         mac_row_28         |                mac_row_32_20 |       2094 |       2093 |       0 |    1 |   3595 |      0 |      0 |    0 |         32 |
+|           (mac_row_28)     |                mac_row_32_20 |        105 |        105 |       0 |    0 |     73 |      0 |      0 |    0 |          0 |
+|           adder_tree_inst  |         adder_tree_32to1_359 |       1986 |       1985 |       0 |    1 |   1986 |      0 |      0 |    0 |          0 |
+|         mac_row_29         |                mac_row_32_21 |       2127 |       2126 |       0 |    1 |   3595 |      0 |      0 |    0 |         32 |
+|           (mac_row_29)     |                mac_row_32_21 |        137 |        137 |       0 |    0 |     73 |      0 |      0 |    0 |          0 |
+|           adder_tree_inst  |         adder_tree_32to1_326 |       1986 |       1985 |       0 |    1 |   1986 |      0 |      0 |    0 |          0 |
+|         mac_row_3          |                mac_row_32_22 |       2127 |       2126 |       0 |    1 |   3595 |      0 |      0 |    0 |         32 |
+|           (mac_row_3)      |                mac_row_32_22 |        137 |        137 |       0 |    0 |     73 |      0 |      0 |    0 |          0 |
+|           adder_tree_inst  |         adder_tree_32to1_293 |       1986 |       1985 |       0 |    1 |   1986 |      0 |      0 |    0 |          0 |
+|         mac_row_30         |                mac_row_32_23 |       2126 |       2125 |       0 |    1 |   3596 |      0 |      0 |    0 |         32 |
+|           (mac_row_30)     |                mac_row_32_23 |        136 |        136 |       0 |    0 |     74 |      0 |      0 |    0 |          0 |
+|           adder_tree_inst  |         adder_tree_32to1_260 |       1986 |       1985 |       0 |    1 |   1986 |      0 |      0 |    0 |          0 |
+|         mac_row_31         |                mac_row_32_24 |       2095 |       2094 |       0 |    1 |   3595 |      0 |      0 |    0 |         32 |
+|           (mac_row_31)     |                mac_row_32_24 |        105 |        105 |       0 |    0 |     73 |      0 |      0 |    0 |          0 |
+|           adder_tree_inst  |         adder_tree_32to1_227 |       1986 |       1985 |       0 |    1 |   1986 |      0 |      0 |    0 |          0 |
+|         mac_row_4          |                mac_row_32_25 |       2094 |       2093 |       0 |    1 |   3595 |      0 |      0 |    0 |         32 |
+|           (mac_row_4)      |                mac_row_32_25 |        105 |        105 |       0 |    0 |     73 |      0 |      0 |    0 |          0 |
+|           adder_tree_inst  |         adder_tree_32to1_194 |       1986 |       1985 |       0 |    1 |   1986 |      0 |      0 |    0 |          0 |
+|         mac_row_5          |                mac_row_32_26 |       2127 |       2126 |       0 |    1 |   3595 |      0 |      0 |    0 |         32 |
+|           (mac_row_5)      |                mac_row_32_26 |        137 |        137 |       0 |    0 |     73 |      0 |      0 |    0 |          0 |
+|           adder_tree_inst  |         adder_tree_32to1_161 |       1986 |       1985 |       0 |    1 |   1986 |      0 |      0 |    0 |          0 |
+|         mac_row_6          |                mac_row_32_27 |       2095 |       2094 |       0 |    1 |   3595 |      0 |      0 |    0 |         32 |
+|           (mac_row_6)      |                mac_row_32_27 |        105 |        105 |       0 |    0 |     73 |      0 |      0 |    0 |          0 |
+|           adder_tree_inst  |         adder_tree_32to1_128 |       1986 |       1985 |       0 |    1 |   1986 |      0 |      0 |    0 |          0 |
+|         mac_row_7          |                mac_row_32_28 |       2101 |       2100 |       0 |    1 |   3595 |      0 |      0 |    0 |         32 |
+|           (mac_row_7)      |                mac_row_32_28 |        105 |        105 |       0 |    0 |     73 |      0 |      0 |    0 |          0 |
+|           adder_tree_inst  |          adder_tree_32to1_95 |       1986 |       1985 |       0 |    1 |   1986 |      0 |      0 |    0 |          0 |
+|         mac_row_8          |                mac_row_32_29 |       2133 |       2132 |       0 |    1 |   3596 |      0 |      0 |    0 |         32 |
+|           (mac_row_8)      |                mac_row_32_29 |        137 |        137 |       0 |    0 |     74 |      0 |      0 |    0 |          0 |
+|           adder_tree_inst  |          adder_tree_32to1_62 |       1986 |       1985 |       0 |    1 |   1986 |      0 |      0 |    0 |          0 |
+|         mac_row_9          |                mac_row_32_30 |       2127 |       2126 |       0 |    1 |   3595 |      0 |      0 |    0 |         32 |
+|           (mac_row_9)      |                mac_row_32_30 |        137 |        137 |       0 |    0 |     73 |      0 |      0 |    0 |          0 |
+|           adder_tree_inst  |             adder_tree_32to1 |       1986 |       1985 |       0 |    1 |   1986 |      0 |      0 |    0 |          0 |
+|     memory_subsystem_inst  |       memory_subsystem_32x32 |       4499 |       4499 |       0 |    0 |   2597 |      0 |      0 |    0 |          0 |
+|       input_buffer_inst    |              input_buffer_32 |       2460 |       2460 |       0 |    0 |    517 |      0 |      0 |    0 |          0 |
+|       output_buffer_inst   |             output_buffer_32 |        604 |        604 |       0 |    0 |   2064 |      0 |      0 |    0 |          0 |
+|       weight_memory_inst   |     weight_memory_bram_32x32 |       1437 |       1437 |       0 |    0 |     16 |      0 |      0 |    0 |          0 |
++----------------------------+------------------------------+------------+------------+---------+------+--------+--------+--------+------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+
